@@ -1,0 +1,147 @@
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #17243a;
+  background: #f7f9fc;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px max(5%, calc((100% - 1120px) / 2));
+  background: white;
+  border-bottom: 1px solid #dce3eb;
+}
+.brand {
+  font-size: 26px;
+  font-weight: bold;
+  color: #17243a;
+  text-decoration: none;
+}
+.brand span {
+  color: #1764ad;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+nav a {
+  color: #37465b;
+  text-decoration: none;
+}
+nav a:hover,
+nav a[aria-current="page"] {
+  color: #155da2;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+main {
+  max-width: 1120px;
+  margin: auto;
+  padding: 60px 24px;
+  min-height: 75vh;
+}
+section {
+  margin-bottom: 56px;
+}
+.hero {
+  text-align: center;
+}
+h1 {
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin: 16px 0;
+}
+h2 {
+  font-size: 28px;
+}
+p {
+  max-width: 680px;
+}
+.hero p {
+  margin: 16px auto 28px;
+}
+.eyebrow {
+  color: #155da2;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.button {
+  display: inline-block;
+  border: 0;
+  border-radius: 8px;
+  background: #155da2;
+  color: white;
+  padding: 12px 24px;
+  font: inherit;
+  text-decoration: none;
+}
+.button:disabled {
+  background: #526175;
+  cursor: not-allowed;
+}
+.secondary {
+  color: #155da2;
+  margin-left: 16px;
+}
+.preview {
+  display: grid;
+  place-items: center;
+  min-height: 280px;
+  margin-top: 40px;
+  padding: 24px;
+  background: #e8eef5;
+  border: 2px dashed #8294aa;
+  border-radius: 16px;
+  color: #3d5069;
+  text-align: center;
+}
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+article {
+  background: white;
+  border: 1px solid #dce3eb;
+  padding: 24px;
+  border-radius: 12px;
+}
+article h3 {
+  margin-top: 0;
+}
+.muted {
+  color: #526175;
+}
+footer {
+  text-align: center;
+  border-top: 1px solid #dce3eb;
+  padding: 24px;
+  color: #526175;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #155da2;
+  outline-offset: 4px;
+}
+@media (max-width: 700px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+  nav {
+    gap: 14px;
+  }
+  main {
+    padding-top: 36px;
+  }
+}
