@@ -3,17 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>App Name | About</title>
+    <script>
+      if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.classList.add("dark-mode");
+      }
+    </script>
+    <title>Pokedex | About</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header>
-      <a class="brand" href="index.html">App Name<span>.</span></a>
+      <a class="brand" href="index.html">Pokedex</a>
       <nav aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="how-to-use.html">How to use</a>
         <a href="download.html">Download</a>
         <a href="contact.html" aria-current="page">About</a>
+        <button id="theme-toggle" type="button" title="Toggle dark mode">
+          🌙
+        </button>
       </nav>
     </header>
     <main>
@@ -36,6 +44,7 @@
         <!-- GitLab link. -->
       </section>
     </main>
-    <footer>App · SEP1 student project</footer>
+    <footer>Pokedex · SEP1 student project</footer>
+    <script src="script.js"></script>
   </body>
 </html>

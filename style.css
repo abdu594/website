@@ -1,4 +1,3 @@
-
 * {
   box-sizing: border-box;
 }
@@ -144,4 +143,51 @@ button:focus-visible {
   main {
     padding-top: 36px;
   }
+}
+#theme-toggle {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Dark mode background and text */
+html.dark-mode,
+.dark-mode body {
+  background: #121212;
+  color: #f1f5f9;
+}
+/* Header and feature cards */
+.dark-mode header,
+.dark-mode article {
+  background: #1e1e1e;
+  border-color: #333333;
+}
+
+/* Navigation and logo */
+.dark-mode .brand,
+.dark-mode nav a {
+  color: #f1f5f9;
+}
+
+/* Links and accent colours */
+.dark-mode .eyebrow,
+.dark-mode .secondary,
+.dark-mode nav a:hover,
+.dark-mode nav a[aria-current="page"] {
+  color: #90caf9;
+}
+
+/* Screenshot preview */
+.dark-mode .preview {
+  background: #252525;
+  color: #cbd5e1;
+  border-color: #475569;
+}
+
+/* Footer and muted text */
+.dark-mode footer,
+.dark-mode .muted {
+  color: #94a3b8;
+  border-color: #333333;
 }

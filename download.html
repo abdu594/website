@@ -3,23 +3,32 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>App Name | Download</title>
+    <script>
+      if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.classList.add("dark-mode");
+      }
+    </script>
+    <title>Pokedex | Download</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header>
-      <a class="brand" href="index.html">App Name.</a>
+      <a class="brand" href="index.html">Pokedex</a>
       <nav aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="how-to-use.html">How to use</a>
         <a href="download.html" aria-current="page">Download</a>
         <a href="contact.html">About</a>
+
+        <button id="theme-toggle" type="button" title="Toggle dark mode">
+          🌙
+        </button>
       </nav>
     </header>
     <main>
       <section>
         <p class="eyebrow">DOWNLOAD</p>
-        <h1>Get App.</h1>
+        <h1>Get Pokedex.</h1>
         <p>The Java desktop application is currently in development.</p>
         <button class="button" disabled>Download – coming soon</button>
         <p class="muted">
@@ -28,6 +37,8 @@
         <!-- TODO: Replace the disabled button with an anchor linking to the actual Java release, using the download attribute if appropriate. -->
       </section>
     </main>
-    <footer>App · SEP1 student project</footer>
+    <footer>Pokedex · SEP1 student project</footer>
+
+    <script src="script.js"></script>
   </body>
 </html>
