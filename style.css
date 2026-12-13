@@ -107,7 +107,7 @@ p {
 }
 .features {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 article {
@@ -190,4 +190,42 @@ html.dark-mode,
 .dark-mode .muted {
   color: #94a3b8;
   border-color: #333333;
+}
+/* Responsive application screenshots */
+.preview img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+/* App preview container */
+.preview {
+  border: none;
+  padding: 0;
+  background: transparent;
+}
+
+/* App screenshot */
+.preview img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+/* Feature guide spacing */
+.feature-guide {
+  margin-top: 40px;
+}
+
+/* Step-by-step instructions */
+.feature-guide ol {
+  padding-left: 24px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+/* Spacing between feature subsections */
+.feature-guide h3 {
+  margin-top: 30px;
+  margin-bottom: 12px;
 }

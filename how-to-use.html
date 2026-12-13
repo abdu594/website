@@ -30,7 +30,7 @@
       <section>
         <p class="eyebrow">FEATURES</p>
         <h1>How to use Pokedex.</h1>
-        <p>These are the planned features of the desktop application.</p>
+        <p>Everything you need to manage your Pokémon card collection.</p>
         <div class="features">
           <article>
             <h3>Register cards</h3>
@@ -44,12 +44,144 @@
             <h3>Sort and manage</h3>
             <p>Organise and update your collection.</p>
           </article>
+          <article>
+            <h3>Collection statistics</h3>
+            <p>Track your collection growth and completion progress.</p>
+          </article>
         </div>
-        <div class="preview">Add a screenshots here</div>
-        <h2>Import and export</h2>
-        <p>Backup instructions will be added when the application is ready.</p>
-        <!-- TODO: Add actual import/export steps. -->
-      </section>
+        <section class="feature-guide">
+          <h2>1. Register cards</h2>
+          <p>Follow these steps to add cards to your collection:</p>
+
+          <ol>
+            <li>Select a Pokémon card from the main screen.</li>
+            <li>Choose the card variant.</li>
+            <li>Select the condition of your card.</li>
+            <li>Choose the quantity using the + and - buttons.</li>
+            <li>Click "Add to collection" to save your cards.</li>
+          </ol>
+
+          <div class="preview">
+            <img
+              src="images/add-card.png"
+              alt="Adding a Pokémon card to the collection"
+              loading="lazy"
+            />
+          </div>
+        </section>
+        <section class="feature-guide">
+          <h2>2. Search and filter</h2>
+
+          <p>
+            Find specific Pokémon cards by using the search bar and combining
+            different filters.
+          </p>
+
+          <ol>
+            <li>Enter a card name in the search bar.</li>
+            <li>Select your preferred filters from the right panel.</li>
+            <li>Combine multiple filters to narrow down the results.</li>
+            <li>Browse the matching Pokémon cards.</li>
+            <li>Click "Clear" to reset the filters.</li>
+          </ol>
+
+          <div class="preview">
+            <img
+              src="images/search-filter.png"
+              alt="Filtering Pokémon cards by series, evolution stage and retreat cost"
+              loading="lazy"
+            />
+          </div>
+        </section>
+        <section class="feature-guide">
+          <h2>3. Sort and manage collection</h2>
+
+          <p>
+            Manage your personal Pokémon card collection and keep track of your
+            owned cards.
+          </p>
+
+          <ol>
+            <li>Click "Collection" to view your owned cards.</li>
+            <li>Use the filters to find specific cards.</li>
+            <li>Use "Sort by condition" to organise your cards.</li>
+            <li>Select a card to update its quantity or condition.</li>
+            <li>Click "Clear" to reset the filters.</li>
+          </ol>
+
+          <div class="preview">
+            <img
+              src="images/collection.png"
+              alt="Managing and sorting a Pokémon card collection"
+              loading="lazy"
+            />
+          </div>
+        </section>
+        <section class="feature-guide">
+          <h2>4. Collection statistics</h2>
+
+          <p>
+            Track your collection progress and explore detailed statistics about
+            your Pokémon cards.
+          </p>
+
+          <ol>
+            <li>Click "Statistics" from the main screen.</li>
+            <li>View your total cards, unique cards and duplicates.</li>
+            <li>Track your catalogue completion percentage.</li>
+            <li>View your collection growth by month, year or all time.</li>
+            <li>
+              Explore statistics by expansion, type, condition and rarity.
+            </li>
+          </ol>
+
+          <div class="preview">
+            <img
+              src="images/statistics.png"
+              alt="Pokémon collection statistics and growth charts"
+              loading="lazy"
+            />
+          </div>
+<section class="feature-guide">
+  <h2>5. Import and export</h2>
+
+  <p>Save a backup of your Pokémon card collection
+     or import a previously exported collection
+     using CSV files.</p>
+
+  <!-- Export instructions -->
+  <h3>Export your collection</h3>
+
+  <ol>
+    <li>Open the Statistics page.</li>
+    <li>Click "Export" in the top-right corner.</li>
+    <li>Choose where to save your collection.</li>
+    <li>Enter a filename, such as collection.csv.</li>
+    <li>Click "Save" to export your collection.</li>
+  </ol>
+
+  <div class="preview">
+    <img src="images/export.png"
+         alt="Exporting a Pokémon collection as a CSV file"
+         loading="lazy">
+  </div>
+
+  <!-- Import instructions -->
+  <h3>Import your collection</h3>
+
+  <ol>
+    <li>Open the Statistics page.</li>
+    <li>Click "Import" in the top-right corner.</li>
+    <li>Locate your previously exported CSV file.</li>
+    <li>Select the file and click "Open".</li>
+  </ol>
+
+  <div class="preview">
+    <img src="images/import.png"
+         alt="Importing a Pokémon collection from a CSV file"
+         loading="lazy">
+  </div>
+</section>
     </main>
     <footer>Pokedex · SEP1 student project</footer>
     <script src="script.js"></script>
