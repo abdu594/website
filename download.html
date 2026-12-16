@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -25,18 +26,81 @@
         </button>
       </nav>
     </header>
+
     <main>
       <section>
         <p class="eyebrow">DOWNLOAD</p>
         <h1>Get Pokedex.</h1>
-        <p>The Java desktop application is currently in development.</p>
-        <button class="button" disabled>Download – coming soon</button>
-        <p class="muted">
-          The download will be available when the first version is ready.
+        <p>
+          Download Pokedex and start managing your Pokémon card collection.
         </p>
-        <!-- TODO: Replace the disabled button with an anchor linking to the actual Java release, using the download attribute if appropriate. -->
+        <p class="muted">Version 1.0.0 · Free to download</p>
+
+        <div class="download-grid">
+          <div class="download-card">
+            <h2>Windows</h2>
+            <p class="muted">64-bit · Java included</p>
+
+            <div class="download-buttons">
+              <a class="button" href="https://github.com/alexmark7/PokemonCardProject/releases/download/v1.0.0/Pokedex-v1.0.0-Windows.zip.001">
+                Download Part 1
+              </a>
+
+              <a class="button" href="https://github.com/alexmark7/PokemonCardProject/releases/download/v1.0.0/Pokedex-v1.0.0-Windows.zip.002">
+                Download Part 2
+              </a>
+            </div>
+
+            <h3>Installation</h3>
+            <ol>
+              <li>Download both parts.</li>
+              <li>Place both files in the same folder.</li>
+              <li>Extract Part 1 using <a href="https://www.7-zip.org/">7-Zip</a>.</li>
+              <li>Open the extracted Pokedex-Windows folder.</li>
+              <li>Launch Pokedex.exe.</li>
+            </ol>
+
+            <p class="muted">No additional Java installation required.</p>
+          </div>
+
+          <div class="download-card">
+            <h2>macOS</h2>
+            <p class="muted">Intel and Apple Silicon · Untested</p>
+
+            <div class="download-buttons">
+              <a class="button" href="https://github.com/alexmark7/PokemonCardProject/releases/download/v1.0.0/Pokedex-v1.0.0-macOS.zip.001">
+                Download Part 1
+              </a>
+
+              <a class="button" href="https://github.com/alexmark7/PokemonCardProject/releases/download/v1.0.0/Pokedex-v1.0.0-macOS.zip.002">
+                Download Part 2
+              </a>
+            </div>
+
+            <h3>Installation</h3>
+            <ol>
+              <li>Install <a href="https://bell-sw.com/pages/downloads/">Liberica JDK 26 Full</a>.</li>
+              <li>Download both parts into the same folder.</li>
+              <li>Extract Part 1 using <a href="https://www.keka.io/">Keka</a>.</li>
+              <li>Open Terminal in the extracted Pokedex-macOS folder.</li>
+              <li>Run <code>sh Pokedex.command</code>.</li>
+            </ol>
+
+            <p class="muted">Requires Java 26 with JavaFX.</p>
+          </div>
+        </div>
+
+        <p class="muted">
+          Both download parts are required. Keep all application files
+          and the data folder together.
+        </p>
+
+        <a href="https://github.com/alexmark7/PokemonCardProject/releases">
+          View releases on GitHub
+        </a>
       </section>
     </main>
+
     <footer>Pokedex · SEP1 student project</footer>
 
     <script src="script.js"></script>

@@ -256,3 +256,49 @@ html.dark-mode,
 .team li {
   margin-bottom: 8px;
 }
+
+.download-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 32px 0;
+}
+
+.download-card {
+  padding: 28px;
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 16px;
+}
+
+.download-card h2 {
+  margin-bottom: 8px;
+}
+
+.download-card h3 {
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+.download-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.download-buttons .button {
+  text-decoration: none;
+  text-align: center;
+}
+
+.download-card ol {
+  padding-left: 20px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .download-grid {
+    grid-template-columns: 1fr;
+  }
+}
