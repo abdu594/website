@@ -229,3 +229,30 @@ html.dark-mode,
   margin-top: 30px;
   margin-bottom: 12px;
 }
+/* Space below headings */
+.about h1,
+.about h2 {
+  margin-bottom: 15px;
+}
+
+/* Paragraph spacing */
+.about p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* Divider between sections */
+.about hr {
+  margin: 25px 0;
+  border: none;
+  border-top: 1px solid gray;
+}
+/* Project team */
+.team {
+  list-style: none;
+  padding: 0;
+}
+
+.team li {
+  margin-bottom: 8px;
+}
